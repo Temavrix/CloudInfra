@@ -1,0 +1,4 @@
+{
+  "body": "{\"emails\":[{\"id\":\"test-001\",\"subject\":\"Urgent: Project deadline today\",\"body\":\"Please review the final project submission immediately.\"},{\"id\":\"test-002\",\"subject\":\"Weekend sale offers\",\"body\":\"Check out our latest shopping discounts.\"}]}",
+  "isBase64Encoded": false
+}

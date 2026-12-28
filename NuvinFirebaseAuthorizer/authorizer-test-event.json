@@ -1,0 +1,13 @@
+﻿{
+    "version": "2.0",
+    "type": "REQUEST",
+    "headers": {
+        "authorization": "Bearer invalid-test-token"
+    },
+    "requestContext": {
+        "http": {
+            "method": "POST",
+            "path": "/classify"
+        }
+    }
+}
